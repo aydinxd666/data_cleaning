@@ -1,0 +1,81 @@
+     SELECT * FROM Book1;SELECT * FROM Book1;
+     UPDATE Book1
+     SET Field3 = 'Accounting'
+     WHERE Field3 = 'Acconting';
+     SELECT * from Book1;
+     UPDATE Book1
+     SET Field4 = REPLACE(Field4, '/13/', '/12/')
+     WHERE Field4 LIKE '%/13/%';
+     SELECT * FROM Book1;
+     UPDATE Book1
+     SET Field4 = REPLACE(Field4, '/', '-')
+     WHERE Field4 LIKE '%/%';
+     SELECT * FROM Book1;
+     UPDATE Book1
+     SET Field5 = '7000'
+     WHERE Field5 = 'seven thousand';
+     DELETE FROM Book1
+     WHERE Field1 IS NULL OR Field2 IS NULL;
+     UPDATE Book1
+     SET field5 = '5000'
+     WHERE field5 is NULL;
+     SELECT * FROM Book1;
+     
+     UPDATE Book1
+     SET Field5 = REPLACE(Field5, '$', '')
+     WHERE Field5 LIKE '%%';
+     SELECT * FROM Book1;
+     UPDATE Book1
+     SET Field6 = REPLACE(Field6, 'gmil.com', 'gmail.com')
+     WHERE Field6 LIKE '%gmil.com';
+     UPDATE Book1
+     SET Field6 = REPLACE(Field6, 'gmail.com', '@gmail.com')
+     WHERE Field6 LIKE '%gmail.com' AND Field6 NOT LIKE '%@%';
+     
+     UPDATE Book1
+     SET Field6 = REPLACE(Field6, '@com', '.com')
+     WHERE Field6 LIKE '%@%@%';
+     
+     SELECT * FROM Book1;
+     
+     UPDATE Book1
+     SET Field6 = REPLACE(Field6, '@@', '@')
+     WHERE Field6 LIKE '%@@%';
+     
+     SELECT * FROM Book1;
+     
+     UPDATE Book1
+     SET Field6 = Field6 || '.com'  
+     WHERE Field6 NOT LIKE '%.%'   
+       AND Field6 LIKE '%@%';   
+       
+     SELECT * FROM Book1;
+     
+     UPDATE Book1
+     SET Field6 = REPLACE(Field6, '.mail.com', '@mail.com')
+     WHERE Field6 NOT LIKE '%@%'
+       AND Field6 LIKE '%.mail.com';
+     SELECT * FROM Book1;
+     
+     UPDATE Book1
+     SET field4 = '2022-01-30'
+     WHERE field4 = '01-2022-30';
+     
+     SELECT * FROM Book1;
+     
+     UPDATE Book1
+     SET field7 = 'Natamam'
+     WHERE
+         field7 IS NULL
+         OR
+         (field7 LIKE '+994%' AND LENGTH(field7) != 13)
+         OR
+         field7 NOT LIKE '+994%';
+     	
+     SELECT * from Book1;
+     
+     UPDATE Book1
+     SET field7 = 'phone_number'
+     WHERE ROWID = 1;
+     SELECT * FROM Book1;
+     
